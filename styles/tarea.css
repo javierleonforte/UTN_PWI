@@ -5,10 +5,31 @@
 }
 
 .card {
-    width: 300px;
-    background-color: cyan;
-    border: 2px solid black;
-    padding: 2rem;
-    margin: 60px;
-    border-radius: 30px;
+    width: 250px;
+    height: 350px;
+    background-color: gray;
+    position: relative;
+    margin: 10px;
+}
+
+.oferta {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    color: white;
+}
+
+.precio {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    color: white;
+}
+
+.card:hover {
+    box-shadow: 0 0 15px rgb(141, 141, 255);
+}
+
+.precio::after {
+    content: 'USD';
 }
